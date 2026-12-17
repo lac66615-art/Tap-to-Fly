@@ -29,9 +29,13 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
-      - name: Build Vite web app & sync Capacitor Android
+      - name: Build Vite web app & prepare Capacitor Android
         run: |
           npm run build
+          if [ ! -d "android" ]; then
+            npm install @capacitor/android --legacy-peer-deps
+            npx cap add android
+          fi
           npx cap sync android
 
       - name: Make gradlew executable
