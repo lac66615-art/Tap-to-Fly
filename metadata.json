@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Bird Retro Arcade",
+  "description": "A production-grade retro Flappy Bird arcade game with procedural physics, Web Audio synthesizer, parallax scrolling, dynamic particle effects, and high score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
